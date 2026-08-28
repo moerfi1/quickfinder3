@@ -2,11 +2,8 @@
 
 ## QGIS version
 
-Quick Finder is a __QGIS 2.x__ plugin.
-There is not port planned for QGIS 3 since most of its features are already accessible:
-- indexed search: you can use inbuilt locator filter.
-- osm: see [Nominatim Locator Filter plugin](https://github.com/rduivenvoorde/nominatim_locator_filter)
-- geomapfish: see [Geomapfish Locator plugin](https://github.com/opengisch/qgis_geomapfish_locator)
+* Quick Finder was originally a **QGIS 2.x** plugin.
+* This is the upgraded version, based on the QGIS 2 version initially distributed by Denis Rouzaud and Arnaud Morvan, which is now compatible to run on both **QGIS 3.x** and **QGIS 4.x** 
 
 ## Description
 
@@ -16,11 +13,15 @@ See demo on [youtube](http://www.youtube.com/v/bsqMLMqlCYQ&hd=1) (this version i
 
 ## Authors
 
-* Denis Rouzaud @3nids
-* Arnaud Morvan @arnaud-morvan
+* Matthias Lampert
 
 ## Contributors
 
-* Rémi Bovard @rbovard
-* Michaël Douchin @mdouchin
+* Enrico Mahl @MEGis
+* Additional credits go to 
+
+  * Denis Rouzaud @3nids
+  * Arnaud Morvan @arnaud-morvan
+  * Rémi Bovard @rbovard
+  * Michaël Douchin @mdouchin
 
